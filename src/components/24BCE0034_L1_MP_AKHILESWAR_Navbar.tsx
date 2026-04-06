@@ -1,7 +1,7 @@
 import { useNavigate, useLocation } from 'react-router-dom';
 import { TreePine, ExternalLink } from 'lucide-react';
 
-const student_24BCE0034 = "K Akhileswar Reddy";
+const _student_24BCE0034 = "K Akhileswar Reddy";
 const portfolio_24BCE0034 = "https://www.google.com/?zx=1775388070301";
 
 export default function Navbar_24BCE0034_Akhileswar() {

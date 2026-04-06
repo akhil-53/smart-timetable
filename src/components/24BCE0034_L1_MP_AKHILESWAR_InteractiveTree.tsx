@@ -260,7 +260,7 @@ function TreeNodeView({
           node={node}
           onSelect={onSelect}
           activeDepth={activeDepth}
-          subjectName={subjects[node.depth]}
+          _subjectName={subjects[node.depth]}
         />
       )}
 
@@ -324,12 +324,12 @@ function TreeNodeView({
 
 /* Individual Node Card */
 function NodeCard_24BCE0034({
-  node, onSelect, activeDepth, subjectName,
+  node, onSelect, activeDepth, _subjectName,
 }: {
   node: TreeNode;
   onSelect: (depth: number, id: string) => void;
   activeDepth: number;
-  subjectName: string;
+  _subjectName: string;
 }) {
   const { entry, status, reason } = node;
   if (!entry) return null;

@@ -71,7 +71,7 @@ export function checkConstraints_24BCE0034_Akhileswar(
   entry: FacultyEntry,
   takenSlots: Set<string>,
   shiftLock: ShiftLock,
-  currentSubject: string
+  _currentSubject: string
 ): DisableReason {
   const parsed = entry.slots.map(parseSlot_24BCE0034_Akhileswar);
 
